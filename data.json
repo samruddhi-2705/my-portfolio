@@ -1,0 +1,47 @@
+[
+  {
+    "title": "E-Commerce Sales Analysis",
+    "description": "Analyzed 2 years of sales data to identify seasonal trends and optimize inventory levels.",
+    "image": "assets/images/work/work-img-1.jpg",
+    "tags": [
+      "Python",
+      "Pandas",
+      "Matplotlib",
+      "SQL"
+    ],
+    "link": "#"
+  },
+  {
+    "title": "Customer Churn Prediction",
+    "description": "Built a predictive model to identify at-risk customers, reducing churn by 15% in Q3.",
+    "image": "assets/images/work/work-img-2.jpg",
+    "tags": [
+      "Scikit-Learn",
+      "Python",
+      "Tableau"
+    ],
+    "link": "#"
+  },
+  {
+    "title": "Financial KPI Dashboard",
+    "description": "Developed an interactive dashboard for C-level executives to track core financial metrics in real-time.",
+    "image": "assets/images/work/work-img-3.jpg",
+    "tags": [
+      "Power BI",
+      "DAX",
+      "SQL Server"
+    ],
+    "link": "#"
+  },
+  {
+    "title": "A/B Testing Evaluation",
+    "description": "Designed and analyzed A/B tests for a new checkout flow, resulting in a 7% conversion uplift.",
+    "image": "assets/images/work/work-img-4.jpg",
+    "tags": [
+      "R",
+      "Statistics",
+      "Excel"
+    ],
+    "link": "#"
+  }
+]
